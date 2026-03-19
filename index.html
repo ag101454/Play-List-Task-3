@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PULSE//PINK · real music player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="player-container">
+    <div class="glass-card">
+      
+      
+      <div class="player-header">
+        <div class="logo">
+          <span class="bolt">⚡</span>
+          <h1>PULSE//PINK</h1>
+        </div>
+        <div class="time-display" id="currentTime">23:14</div>
+      </div>
+
+      
+      <div class="now-playing-section">
+        <div class="album-art" id="albumArt">
+          <div class="vinyl-overlay"></div>
+          <span class="album-emoji" id="coverEmoji">🎸</span>
+          <div class="pulse-ring"></div>
+        </div>
+        <div class="track-info">
+          <span class="status-badge" id="playStatus">● paused</span>
+          <h2 id="nowPlayingTitle">Midnight Waves</h2>
+          <div class="artist-row">
+            <span id="npArtist">Neon Dreams</span>
+            <span class="dot">•</span>
+            <span class="category-tag" id="npCat">electronic</span>
+          </div>
+          
+          <div class="progress-container">
+            <span id="currentTimeTrack">0:00</span>
+            <div class="progress-bar" id="progressBarContainer">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <span id="durationTime">0:00</span>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="control-panel">
+        <div class="main-controls">
+          <button class="ctrl-btn" id="prevBtn" title="previous">⏮</button>
+          <button class="ctrl-btn play-pause" id="playPauseBtn" title="play/pause">▶</button>
+          <button class="ctrl-btn" id="nextBtn" title="next">⏭</button>
+        </div>
+        
+        
+        <div class="volume-area">
+          <span class="volume-icon">🔊</span>
+          <div class="volume-slider-container">
+            <input type="range" id="volumeSlider" class="volume-slider" min="0" max="1" step="0.01" value="0.7">
+            <div class="slider-glow"></div>
+          </div>
+          <span class="volume-percent" id="volumePercent">70%</span>
+        </div>
+      </div>
+
+
+      <div class="search-filter-section">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="search songs or artists...">
+        </div>
+        
+        <div class="category-filters" id="categoryFilterContainer">
+          <button class="filter-pill active" data-cat="all">all</button>
+          <button class="filter-pill" data-cat="rock">rock</button>
+          <button class="filter-pill" data-cat="electronic">electronic</button>
+          <button class="filter-pill" data-cat="jazz">jazz</button>
+          <button class="filter-pill" data-cat="hip-hop">hip-hop</button>
+          <button class="filter-pill" data-cat="pop">pop</button>
+        </div>
+      </div>
+
+      
+      <div class="playlist-header">
+        <span>🎵 CURRENT PLAYLIST</span>
+        <span class="track-count" id="playlistCount">12 tracks</span>
+      </div>
+
+      
+      <div class="playlist-container" id="playlistContainer"></div>
+
+      
+      <div class="player-footer">
+        <div class="footer-left">
+          <span class="footer-icon">⚡</span>
+          <span>electric vibe • v2.0 • REAL AUDIO</span>
+        </div>
+        <div class="footer-right">
+          <span id="activeTrackInfo">now playing: —</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
